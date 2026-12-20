@@ -10,7 +10,7 @@ import NetworkBackground from './components/NetworkBackground'
 import SectionHeading from './components/SectionHeading'
 import { certifications, education, experience, profile, projects, researchTopics, skillGroups } from './data/portfolio'
 
-const iconMap: Record<string, React.ComponentType<{ size?: number }>> = {
+const iconMap: Record<string, import('lucide-react').LucideIcon> = {
   terminal: Terminal, workflow: Workflow, radar: Radar, cloud: Cloud, target: Target, shield: Shield,
 }
 
